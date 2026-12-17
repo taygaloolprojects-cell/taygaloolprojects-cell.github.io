@@ -93,6 +93,15 @@ body {
   border-radius: 7px;
 }
 
+.brand-avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1.5px solid rgba(56, 189, 248, 0.5);
+  flex-shrink: 0;
+}
+
 .brand-tag {
   font-size: 0.72rem;
   font-weight: 600;
