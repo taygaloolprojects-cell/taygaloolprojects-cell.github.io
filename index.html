@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Taygalool | AI Automation &amp; Python FastAPI Engineer</title>
-  <meta name="description" content="AI Automation & Backend Engineer building deterministic n8n/Make.com pipelines, Python FastAPI microservices, and Gemini Structured Output systems." />
+  <meta name="description" content="AI Automation & Backend Engineer building deterministic n8n/Make.com pipelines, Python FastAPI microservices, Gemini Structured Output systems, and coding agents." />
   <meta property="og:title" content="Taygalool | AI Automation & Python Backend Engineer" />
-  <meta property="og:description" content="Production-grade AI workflows, schema-validated FastAPI microservices, and RAG support agents with open-source reference architectures." />
+  <meta property="og:description" content="Production-grade AI workflows, schema-validated FastAPI microservices, RAG support agents, and Python coding automation." />
   <meta property="og:type" content="website" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -47,7 +47,7 @@
           I help B2B teams replace repetitive manual triage with reliable automation—combining <strong>n8n</strong> and <strong>Make.com</strong> orchestration with typed <strong>Python (FastAPI + Pydantic)</strong> validation and <strong>Google Gemini</strong>.
         </p>
         <div class="hero-cta">
-          <a href="#projects" class="btn btn-primary">Inspect 3 Reference Builds &darr;</a>
+          <a href="#projects" class="btn btn-primary">Inspect 4 Reference Builds &darr;</a>
           <a href="https://github.com/taygaloolprojects-cell" target="_blank" rel="noopener" class="btn btn-secondary">GitHub (@taygaloolprojects-cell)</a>
         </div>
         <div class="hero-metrics">
@@ -56,12 +56,12 @@
             <span>Pydantic rejects malformed LLM JSON before execution</span>
           </div>
           <div class="metric">
-            <strong>Human-in-Loop</strong>
-            <span>Threshold &amp; policy routers isolate edge cases</span>
+            <strong>AST &amp; Human Gates</strong>
+            <span>Syntax checks, math rules &amp; escalation routers</span>
           </div>
           <div class="metric">
-            <strong>3 Pillars</strong>
-            <span>Sales, Finance &amp; Support reference repos live</span>
+            <strong>4 Pillars</strong>
+            <span>Sales, Finance, Support &amp; Coding repos live</span>
           </div>
         </div>
       </div>
@@ -80,13 +80,14 @@
         <pre class="terminal-body"><code>{
   <span class="key">"engineer"</span>: <span class="str">"Taygalool"</span>,
   <span class="key">"focus"</span>: <span class="str">"AI Orchestration &amp; Python APIs"</span>,
-  <span class="key">"orchestration"</span>: [<span class="str">"n8n"</span>, <span class="str">"Make.com"</span>, <span class="str">"Webhooks"</span>],
+  <span class="key">"orchestration"</span>: [<span class="str">"n8n"</span>, <span class="str">"Make.com"</span>, <span class="str">"CLI Agents"</span>],
   <span class="key">"backend"</span>: [<span class="str">"Python 3"</span>, <span class="str">"FastAPI"</span>, <span class="str">"Pydantic v2"</span>],
   <span class="key">"model_runtime"</span>: <span class="str">"gemini-2.5-flash (Structured JSON)"</span>,
   <span class="key">"reference_builds"</span>: {
     <span class="key">"sales_ops"</span>: <span class="str">"ai-lead-enrichment-outreach"</span>,
     <span class="key">"finance_ops"</span>: <span class="str">"ai-invoice-extraction-pipeline"</span>,
-    <span class="key">"support_ops"</span>: <span class="str">"ai-rag-support-agent"</span>
+    <span class="key">"support_ops"</span>: <span class="str">"ai-rag-support-agent"</span>,
+    <span class="key">"coding_agent"</span>: <span class="str">"ai-python-coding-agent"</span>
   }
 }</code></pre>
       </div>
@@ -100,15 +101,16 @@
         <div class="section-head">
           <span class="eyebrow">Open-Source Reference Architectures</span>
           <h2>Production-Style Automation Case Studies</h2>
-          <p>End-to-end reference builds demonstrating webhook intake, FastAPI validation, and conditional routing. Click any diagram to inspect nodes or open the JSON &amp; error-handling spec.</p>
+          <p>End-to-end reference builds demonstrating webhook intake, Pydantic validation, AST/math checks, and conditional routing.</p>
         </div>
 
         <!-- Operational Pillar Filters -->
         <div class="filter-bar">
-          <button class="filter-btn active" data-filter="all">All Pillars (3)</button>
+          <button class="filter-btn active" data-filter="all">All Pillars (4)</button>
           <button class="filter-btn" data-filter="sales">Sales Ops</button>
           <button class="filter-btn" data-filter="finance">Finance Ops</button>
           <button class="filter-btn" data-filter="support">Support Ops</button>
+          <button class="filter-btn" data-filter="coding">Coding Agents</button>
         </div>
       </div>
 
@@ -243,6 +245,55 @@
                 <a href="https://github.com/taygaloolprojects-cell/ai-rag-support-agent" target="_blank" rel="noopener" class="btn btn-primary btn-sm">GitHub Repo &rarr;</a>
                 <button class="btn btn-secondary btn-sm" onclick="openLightbox('assets/support-sheets-ledger.png', 'Support Triage Queues (Escalation_Queue & Auto_Resolved_Tickets)')">Triage Queues</button>
                 <button class="btn btn-ghost btn-sm" onclick="openJsonModal('support')">Payload &amp; Ops Spec</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 4: Coding Agents -->
+        <article class="project-card" data-pillar="coding">
+          <div class="project-media" onclick="openJsonModal('coding')">
+            <div class="blueprint-box">
+              <span class="blueprint-badge">CLI Audit &amp; Safe Patching</span>
+              <div class="blueprint-flow">
+                <span>ast.parse Pre-Check</span> &rarr; <span>Gemini Structured Plan</span> &rarr; <span>Syntax Gate + .bak</span> &rarr; <span>pytest</span>
+              </div>
+            </div>
+            <span class="zoom-hint">&#128269; Inspect Schema</span>
+          </div>
+          <div class="project-content">
+            <div>
+              <div class="project-top">
+                <span class="pillar-tag">04 &bull; Developer Tooling &amp; Coding Agents</span>
+                <span class="status-pill ref"><span class="pill-dot"></span> Reference Build &bull; Live Repo</span>
+              </div>
+              <h3>AI Python Coding &amp; Automated Refactoring Agent</h3>
+              <p class="project-desc">
+                CLI code auditor and refactoring agent built with Python, Pydantic v2, and Gemini Structured Outputs. Runs pre/post <code>ast.parse</code> syntax checks, strips markdown fences, retries transient 503 spikes, and creates <code>.bak</code> backups on <code>--apply</code>.
+              </p>
+              <div class="guardrail-grid">
+                <div class="guardrail-box">
+                  <span class="g-label">Failure Mode Solved</span>
+                  <p>Broken AI code edits overwriting source files or failing syntax/edge cases.</p>
+                </div>
+                <div class="guardrail-box">
+                  <span class="g-label">Deterministic Guardrail</span>
+                  <p>Pre/post <code>ast.parse</code> gate + <code>.bak</code> backup + optional <code>pytest</code> check.</p>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <div class="tag-row">
+                <span>Python 3</span>
+                <span>Pydantic v2</span>
+                <span>ast.parse</span>
+                <span>pytest</span>
+                <span>gemini-2.5-flash</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/taygaloolprojects-cell/ai-python-coding-agent" target="_blank" rel="noopener" class="btn btn-primary btn-sm">GitHub Repo &rarr;</a>
+                <button class="btn btn-ghost btn-sm" onclick="openJsonModal('coding')">Payload &amp; Ops Spec</button>
               </div>
             </div>
           </div>
