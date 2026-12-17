@@ -85,6 +85,25 @@ const sampleSchemas = {
       needs_human_escalation: true,
       escalation_reason: 'Refund request requires manual review and escalation.'
     }
+  },
+  coding: {
+    title: 'CLI coding_agent.py -> CodeChangePlan (Pydantic v2)',
+    opsNote: 'Error Handling: Pre/post ast.parse syntax gates reject invalid Python, strips markdown fences, retries transient 503s, and saves .bak before --apply.',
+    payload: {
+      file_path: 'buggy_sample.py',
+      issue_summary: 'Missing type hints, input validation on negative/non-numeric values, and unsafe nested dict access.',
+      risk_level: 'medium',
+      improvements: [
+        'Added type hints for calculate_discount and get_user_role',
+        'Validated non-negative numeric inputs and capped discount at 100%',
+        'Used safe dictionary lookup to prevent KeyError on missing keys'
+      ],
+      suggested_tests: [
+        'test_calculate_discount_valid',
+        'test_calculate_discount_negative_values',
+        'test_get_user_role_missing_keys'
+      ]
+    }
   }
 };
 
